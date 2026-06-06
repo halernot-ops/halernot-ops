@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hey, I'm DD Daniel Dasuto 👋
 
-<!--
-**halernot-ops/halernot-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> Professional Vibe-Coder.
+>
+> Linux Breaker.
+>
+> Future Rust Enjoyer.
 
-Here are some ideas to get you started:
+## ⚔️ Current Project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### KnightPac
+
+Modern package manager GUI for Arch Linux.
+
+Status: 🚧 Development
+
+## 🐧 Environment
+
+- Arch Linux
+- Zed
+- Trae
+- GPT
+- DeepSeek
+
+## 📈 Goals
+
+- Release KnightPac 0.5
+- Learn Rust
+- Build cool open-source tools
+
+---
+
+I use Arch, btw.
